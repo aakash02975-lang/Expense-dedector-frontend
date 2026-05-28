@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* DARK THEME — default */
+body {
+  --bg: #020617;
+  --bg-secondary: #0d1526;
+  --bg-card: #1e2535;
+  --bg-input: #1e2535;
+  --border: #1e293b;
+  --border-input: #2a3347;
+  --text: #ffffff;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --accent: #3b82f6;
+  --sidebar-bg: #020617;
+  --modal-bg: #161d2e;
+  --table-head: #1a2132;
+  --table-row: #1e2535;
+  --table-row-hover: #232d42;
+
+  background: var(--bg);
+  color: var(--text);
+  transition: background 0.3s, color 0.3s;
+  margin: 0;
+  font-family: 'DM Sans', sans-serif;
+}
+
+/* LIGHT THEME */
+body[data-theme="light"] {
+  --bg: #f8fafc;
+  --bg-secondary: #ffffff;
+  --bg-card: #ffffff;
+  --bg-input: #f1f5f9;
+  --border: #e2e8f0;
+  --border-input: #cbd5e1;
+  --text: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #94a3b8;
+  --sidebar-bg: #ffffff;
+  --modal-bg: #ffffff;
+  --table-head: #f1f5f9;
+  --table-row: #ffffff;
+  --table-row-hover: #f8fafc;
+
+  background: var(--bg);
+  color: var(--text);
+}

@@ -1,0 +1,195 @@
+/* Login.css — no scroll, fits 100vh */
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+.login-page {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #060a14;
+  color: #f1f5f9;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  overflow: hidden;
+}
+
+/* ── NAVBAR ── */
+.navbar {
+  height: 56px;
+  min-height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+  background: #0b0f1a;
+  flex-shrink: 0;
+}
+
+.logo { display: flex; align-items: center; gap: 10px; cursor: pointer; }
+
+.logo-box {
+  width: 34px; height: 34px;
+  background: #2563eb;
+  display: inline-flex; align-items: center; justify-content: center;
+  border-radius: 8px;
+}
+
+.logo-name { display: block; font-size: 14px; font-weight: 700; color: #f1f5f9; line-height: 1.2; }
+.logo-sub  { display: block; font-size: 10px; color: #475569; }
+
+.nav-buttons { display: flex; gap: 8px; align-items: center; }
+
+.login-btn {
+  padding: 6px 14px; border-radius: 7px;
+  border: 1px solid rgba(96,165,250,0.25);
+  background: rgba(96,165,250,0.06);
+  color: #60a5fa; cursor: pointer; font-size: 12px;
+}
+
+.start-btn {
+  padding: 6px 14px; border-radius: 7px; border: none;
+  background: #2563eb; color: #fff; font-size: 12px; font-weight: 600; cursor: pointer;
+}
+.start-btn:hover { background: #1d4ed8; }
+
+/* ── CENTER ── */
+.login-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+  overflow: hidden;
+}
+
+/* ── CARD ── */
+.login-card {
+  width: 420px;
+  background: #0b0f1a;
+  border-radius: 14px;
+  padding: 24px 28px 20px;
+  border: 1px solid rgba(255,255,255,0.06);
+  box-shadow: 0 8px 32px rgba(2,6,23,0.7);
+}
+
+/* ── HEADER ── */
+.login-card-header {
+  display: flex; justify-content: space-between; align-items: flex-start;
+  margin-bottom: 14px;
+}
+
+.login-eyebrow {
+  font-size: 10px; font-weight: 700; letter-spacing: 0.08em;
+  color: #3b82f6; text-transform: uppercase; margin-bottom: 4px;
+}
+
+.login-card h2 { font-size: 19px; font-weight: 700; color: #f1f5f9; margin-bottom: 2px; }
+.login-sub     { font-size: 12px; color: #64748b; }
+
+.login-secure-badge {
+  display: inline-flex; align-items: center; gap: 4px;
+  background: rgba(34,197,94,0.08); border: 1px solid rgba(34,197,94,0.18);
+  color: #4ade80; border-radius: 99px; padding: 3px 9px;
+  font-size: 10px; font-weight: 600; white-space: nowrap; flex-shrink: 0;
+}
+
+/* ── STATS ── */
+.login-stats { display: flex; gap: 7px; margin-bottom: 14px; }
+
+.login-stat {
+  flex: 1; background: #0f172a;
+  border: 1px solid rgba(255,255,255,0.05);
+  border-radius: 9px; padding: 8px 10px;
+  display: flex; flex-direction: column; gap: 1px;
+}
+
+.stat-val { font-size: 14px; font-weight: 700; color: #f1f5f9; }
+.stat-lbl { font-size: 10px; color: #475569; }
+.stat-up  { font-size: 10px; color: #22c55e; font-weight: 600; }
+
+/* ── ERROR ── */
+.login-error {
+  display: flex; align-items: center; gap: 7px;
+  background: rgba(239,68,68,0.1); border: 1px solid rgba(239,68,68,0.28);
+  color: #fca5a5; padding: 8px 12px; border-radius: 8px;
+  font-size: 12px; margin-bottom: 12px;
+}
+
+/* ── FORM ── */
+.login-form { display: flex; flex-direction: column; }
+
+.field-label {
+  font-size: 11px; font-weight: 600; color: #64748b;
+  margin-bottom: 4px; display: block;
+}
+
+.login-form input {
+  padding: 9px 12px; border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.06);
+  background: #070b14; color: #e2e8f0;
+  font-size: 13px; width: 100%; margin-bottom: 10px;
+  outline: none; transition: border-color 0.2s;
+}
+
+.login-form input:focus { border-color: #2563eb; }
+.login-form input::placeholder { color: #2d3b55; }
+
+/* ── EYE ── */
+.login-input-eye {
+  position: relative; display: flex; align-items: center; margin-bottom: 4px;
+}
+.login-input-eye input { width: 100%; padding-right: 40px; margin-bottom: 0; }
+.login-eye-icon {
+  position: absolute; right: 11px; cursor: pointer;
+  color: #475569; display: flex; align-items: center; user-select: none;
+}
+.login-eye-icon:hover { color: #94a3b8; }
+
+/* ── FORGOT ── */
+.forgot-row { display: flex; justify-content: flex-end; margin: 4px 0 12px; }
+.forgot-link { font-size: 11px; color: #3b82f6; cursor: pointer; }
+.forgot-link:hover { text-decoration: underline; }
+
+/* ── SUBMIT ── */
+.login-submit {
+  padding: 10px; border-radius: 9px; border: none;
+  background: #2563eb; color: #fff;
+  font-size: 13px; font-weight: 600; cursor: pointer; width: 100%;
+  display: flex; align-items: center; justify-content: center;
+  transition: background 0.2s;
+}
+.login-submit:hover { background: #1d4ed8; }
+.login-submit:disabled { opacity: 0.55; cursor: not-allowed; }
+
+/* ── SPINNER ── */
+.login-spinner {
+  display: inline-block; width: 14px; height: 14px;
+  border: 2px solid rgba(255,255,255,0.25); border-top-color: #fff;
+  border-radius: 50%; animation: spin 0.6s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* ── DIVIDER ── */
+.login-divider { display: flex; align-items: center; gap: 9px; margin: 12px 0; }
+.divider-line { flex: 1; height: 1px; background: rgba(255,255,255,0.06); }
+.divider-text { font-size: 11px; color: #334155; white-space: nowrap; }
+
+/* ── GOOGLE ── */
+.login-google-btn {
+  width: 100%; padding: 9px; border-radius: 9px;
+  border: 1px solid rgba(255,255,255,0.08);
+  background: rgba(255,255,255,0.02); color: #94a3b8;
+  font-size: 13px; cursor: pointer;
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  transition: background 0.2s;
+}
+.login-google-btn:hover { background: rgba(255,255,255,0.05); }
+
+/* ── FOOTER ── */
+.signup-link { margin-top: 12px; color: #475569; font-size: 12px; text-align: center; }
+.signup-link span { color: #3b82f6; margin-left: 4px; cursor: pointer; font-weight: 500; }
+.signup-link span:hover { text-decoration: underline; }
+
+@media (max-width: 480px) {
+  .login-card { width: 100%; padding: 20px 16px; }
+}

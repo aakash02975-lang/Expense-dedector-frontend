@@ -1,0 +1,187 @@
+/* Signup.css — no scroll, fits 100vh */
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+.sign-page {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #060a14;
+  color: #f1f5f9;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  overflow: hidden;
+}
+
+/* ── NAVBAR ── */
+.sign-navbar {
+  height: 56px;
+  min-height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+  background: #0b0f1a;
+  flex-shrink: 0;
+}
+
+.sign-logo { display: flex; align-items: center; gap: 10px; cursor: pointer; }
+
+.sign-logo-box {
+  width: 34px; height: 34px;
+  background: #2563eb;
+  display: inline-flex; align-items: center; justify-content: center;
+  border-radius: 8px;
+}
+
+.sign-logo-name { display: block; font-size: 14px; font-weight: 700; color: #f1f5f9; line-height: 1.2; }
+.sign-logo-sub  { display: block; font-size: 10px; color: #475569; }
+
+.sign-nav-btns { display: flex; gap: 8px; align-items: center; }
+
+.sign-nav-login {
+  padding: 6px 14px; border-radius: 7px;
+  border: 1px solid rgba(255,255,255,0.08);
+  background: transparent; color: #94a3b8; cursor: pointer; font-size: 12px;
+}
+.sign-nav-login:hover { color: #f1f5f9; }
+
+.sign-nav-start {
+  padding: 6px 14px; border-radius: 7px;
+  border: 1px solid rgba(96,165,250,0.25);
+  background: rgba(96,165,250,0.06);
+  color: #60a5fa; font-size: 12px; font-weight: 600; cursor: pointer;
+}
+
+/* ── CENTER ── */
+.sign-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+  overflow: hidden;
+}
+
+/* ── CARD ── */
+.sign-card {
+  width: 500px;
+  background: #0b0f1a;
+  border-radius: 14px;
+  padding: 22px 28px 18px;
+  border: 1px solid rgba(255,255,255,0.06);
+  box-shadow: 0 8px 32px rgba(2,6,23,0.7);
+}
+
+/* ── HEADER ── */
+.sign-eyebrow {
+  font-size: 10px; font-weight: 700; letter-spacing: 0.08em;
+  color: #3b82f6; text-transform: uppercase; margin-bottom: 4px;
+}
+
+.sign-title { font-size: 19px; font-weight: 700; color: #f1f5f9; margin-bottom: 2px; }
+.sign-desc  { font-size: 12px; color: #64748b; margin-bottom: 16px; }
+
+/* ── LABEL ── */
+.sign-label {
+  display: block; font-size: 11px; font-weight: 600;
+  color: #64748b; margin-bottom: 4px;
+}
+
+/* ── INPUT ── */
+.sign-input {
+  width: 100%; padding: 8px 12px; border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.06);
+  background: #070b14; color: #e2e8f0;
+  font-size: 13px; outline: none; margin-bottom: 11px;
+  transition: border-color 0.2s;
+}
+.sign-input:focus { border-color: #2563eb; }
+.sign-input::placeholder { color: #2d3b55; }
+
+/* ── 2-COLUMN GRID ── */
+.sign-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 14px;
+}
+
+.sign-grid .sign-label { margin-top: 0; }
+.sign-grid .sign-input { margin-bottom: 11px; }
+
+/* ── PHONE ── */
+.sign-phone-wrap { position: relative; margin-bottom: 11px; }
+.sign-phone-pre {
+  position: absolute; left: 12px; top: 50%; transform: translateY(-50%);
+  font-size: 13px; color: #475569; pointer-events: none;
+}
+.sign-phone-inp { padding-left: 36px !important; margin-bottom: 0 !important; }
+
+/* ── EYE ── */
+.sign-input-eye { position: relative; display: flex; align-items: center; margin-bottom: 6px; }
+.sign-input-eye .sign-input { padding-right: 40px; margin-bottom: 0; width: 100%; }
+.sign-eye-icon {
+  position: absolute; right: 11px; cursor: pointer;
+  color: #475569; display: flex; align-items: center; user-select: none;
+}
+.sign-eye-icon:hover { color: #94a3b8; }
+
+/* ── STRENGTH ── */
+.sign-strength-wrap { display: flex; align-items: center; gap: 9px; margin-bottom: 11px; }
+.sign-strength-bar-bg { flex: 1; height: 3px; background: #1e293b; border-radius: 99px; overflow: hidden; }
+.sign-strength-bar-fill { height: 100%; border-radius: 99px; transition: width 0.3s, background 0.3s; }
+.sign-strength-label { font-size: 11px; font-weight: 600; min-width: 48px; text-align: right; }
+
+/* ── TRUST ── */
+.sign-trust {
+  display: flex; align-items: flex-start; gap: 7px;
+  background: rgba(34,197,94,0.05); border: 1px solid rgba(34,197,94,0.12);
+  border-radius: 8px; padding: 8px 11px;
+  font-size: 11px; color: #475569; margin-bottom: 14px; line-height: 1.5;
+}
+.sign-trust svg { margin-top: 1px; flex-shrink: 0; }
+
+/* ── SUBMIT ── */
+.sign-btn {
+  width: 100%; padding: 10px; border-radius: 9px; border: none;
+  background: #2563eb; color: #fff;
+  font-size: 13px; font-weight: 600; cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  transition: background 0.2s;
+}
+.sign-btn:hover { background: #1d4ed8; }
+.sign-btn:disabled { opacity: 0.55; cursor: not-allowed; }
+
+/* ── SPINNER ── */
+.sign-spinner {
+  display: inline-block; width: 14px; height: 14px;
+  border: 2px solid rgba(255,255,255,0.25); border-top-color: #fff;
+  border-radius: 50%; animation: spin 0.6s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* ── DIVIDER ── */
+.sign-divider { display: flex; align-items: center; gap: 9px; margin: 12px 0; }
+.sign-div-line { flex: 1; height: 1px; background: rgba(255,255,255,0.06); }
+.sign-div-txt { font-size: 11px; color: #334155; white-space: nowrap; }
+
+/* ── GOOGLE ── */
+.sign-google {
+  width: 100%; padding: 9px; border-radius: 9px;
+  border: 1px solid rgba(255,255,255,0.08);
+  background: rgba(255,255,255,0.02); color: #94a3b8;
+  font-size: 13px; cursor: pointer;
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  transition: background 0.2s;
+}
+.sign-google:hover { background: rgba(255,255,255,0.05); }
+
+/* ── FOOTER ── */
+.sign-footer { margin-top: 12px; font-size: 12px; color: #475569; text-align: center; }
+.sign-footer span { color: #3b82f6; cursor: pointer; font-weight: 500; }
+.sign-footer span:hover { text-decoration: underline; }
+
+@media (max-width: 540px) {
+  .sign-card { width: 100%; padding: 18px 16px; }
+  .sign-grid { grid-template-columns: 1fr; gap: 0; }
+}
